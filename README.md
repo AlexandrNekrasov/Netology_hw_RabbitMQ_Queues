@@ -46,17 +46,22 @@ $ cat /etc/hosts
 
 ![Screenshot_5](img/Screenshot_5.png)
 
+![Screenshot_8](img/Screenshot_8.png)
+
 Также приложите вывод команды с двух нод:
 ```
 $ rabbitmqctl cluster_status
 ```
 ![Screenshot_4](img/Screenshot_4.png)
 ![Screenshot_7](img/Screenshot_7.png)
+
 Для закрепления материала снова запустите скрипт producer.py и приложите скриншот выполнения команды на каждой из нод:
 ```
 $ rabbitmqadmin get queue='hello'
 ```
-![Screenshot_8](img/Screenshot_8.png)
+![Screenshot_10](img/Screenshot_10.png)
+![Screenshot_11](img/Screenshot_11.png)
+
 После чего попробуйте отключить одну из нод, желательно ту, к которой подключались из скрипта, затем поправьте параметры подключения в скрипте consumer.py на вторую ноду и запустите его.
 
 `Приложите скриншот результата работы второго скрипта.`
